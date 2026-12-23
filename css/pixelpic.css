@@ -8609,3 +8609,13 @@ html, body { overflow-x: clip; }
 .testimonial-content blockquote { font-size: 1.15rem; line-height: 1.45; }
 .testimonial-content .spacer-small { display: none; }
 @media (max-width: 479px) { .testimonial-slider { padding: 0 2.75rem 2rem; } .testimonial-text { font-size: 1.05rem; } .testimonial-slider .slide-arrow { width: 2.25rem; height: 2.25rem; } }
+/* phone hero: large photo square on top, wordmark below it, contact button right after */
+@media (max-width: 767px) and (orientation: portrait) {
+  .header-component-grid { height: calc(var(--s) + 4rem); --s: 100vh; --c: min(21.5vw, calc((var(--s) - 13.5rem) / 4.85)); --h: clamp(1.75rem, 8vw, 3.25rem); --y: calc(5rem + 2.25 * var(--c) + .35 * (var(--s) - 13.5rem - 4.85 * var(--c))); }
+  .header-component-grid .header-card-wrapper, .hero-x { top: var(--y); }
+  .hero-word { top: calc(var(--y) + 2.6 * var(--c) + .5 * var(--h)); }
+  .hero-c { margin-bottom: .35rem; }
+  .header-component-grid > .padding-global { grid-area: 1 / 1 / -1 / -1 !important; align-self: start !important; position: absolute; left: 0; right: 0; top: calc(var(--y) + 2.6 * var(--c) + var(--h) + 1.75rem); }
+  .header-component-grid .header-inner-grid { padding-bottom: 0; }
+}
+@supports (height: 100svh) { @media (max-width: 767px) and (orientation: portrait) { .header-component-grid { --s: 100svh; } } }
