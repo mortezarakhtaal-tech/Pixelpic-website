@@ -8562,5 +8562,10 @@ html, body { overflow-x: clip; }
 .footer-logo { height: auto; width: 17rem; max-width: 100%; }
 .navbar:has(.w--open) .logo[src*="header"], .navbar:has(.w--open) .alternate-logo[src*="header"] { content: url("/images/logo/pixelpic-header-dark.svg"); }
 @media (max-width: 767px) { .logo-wrap, .logo, .alternate-logo { height: 2.25rem; } .footer-logo { width: 14rem; } }
-.logo[src*="footer"], .alternate-logo[src*="footer"], .logo-wrap:has(.logo[src*="footer"]) { height: 4rem; }
-@media (max-width: 767px) { .logo[src*="footer"], .alternate-logo[src*="footer"], .logo-wrap:has(.logo[src*="footer"]) { height: 3.25rem; } }
+.section-home-header .brand-link { background: #ebebeb; box-shadow: 0 0 0 .5rem #ebebeb; }
+.navbar:has(.w--open) .brand-link { background: transparent; box-shadow: none; }
+.hero-logo { display: block; width: 82vw; max-width: none; height: auto; }
+.logo-run { display: inline-block; height: .95em; width: auto; max-width: none; margin-right: .35em; vertical-align: middle; }
+.hero-dots { grid-area: 1 / 1 / 7 / 7; place-self: center; z-index: 4; mix-blend-mode: normal; pointer-events: none; }
+.about-title { white-space: nowrap; }
+.marquee-text-container.about-page { mix-blend-mode: normal; }
