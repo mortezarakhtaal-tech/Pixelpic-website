@@ -8560,7 +8560,7 @@ html, body { overflow-x: clip; }
 .logo, .alternate-logo { height: 2.75rem; width: auto; max-width: none; display: block; }
 .alternate-logo { opacity: 1; }
 .footer-logo { height: auto; width: 17rem; max-width: 100%; }
-.navbar:has(.w--open) .logo[src*="header"], .navbar:has(.w--open) .alternate-logo[src*="header"] { content: url("/images/logo/pixelpic-header-dark.svg"); }
+.navbar:has(.w--open) .logo[src*="header"], .navbar:has(.w--open) .alternate-logo[src*="header"] { content: url("/images/logo/pixelpic-header-dark.svg?v=2"); }
 @media (max-width: 767px) { .logo-wrap, .logo, .alternate-logo { height: 2.25rem; } .footer-logo { width: 14rem; } }
 .section-home-header .brand-link { background: #ebebeb; box-shadow: 0 0 0 .5rem #ebebeb; }
 .navbar:has(.w--open) .brand-link { background: transparent; box-shadow: none; }
