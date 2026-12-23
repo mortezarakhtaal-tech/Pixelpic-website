@@ -8796,3 +8796,8 @@ body:has(.section-about-story) { --step: 10.5rem; --pull: -3rem; }
 .section-about-story ~ .call-to-action .section-spacer { height: var(--step); }
 .section-about-story .spacer-huge { padding-top: 2.25rem; }
 @media (max-width: 767px) { .section-about-work-process .padding-top.padding-xxhuge { padding-top: 3rem; } }
+/* about hero: slim logo ticker */
+.section-about-header .about-title { font-size: clamp(2.75rem, 5vw, 5rem); line-height: 1; }
+.section-about-header .marquee-text-component { gap: 0; }
+.section-about-header .marquee-text-container.about-page { position: relative; z-index: 0; }
+.section-about-header .about-image-wrapper { position: relative; z-index: 2; }
