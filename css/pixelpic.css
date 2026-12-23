@@ -8691,3 +8691,19 @@ html, body { overflow-x: clip; }
 @media (max-width: 359px) { .section-home-services .service-title { font-size: 6.1vw; } .section-home-services .service-image { width: 2.75rem; } }
 @media (max-width: 359px) and (min-height: 500px) { .section-home-services .service-content-grid { min-height: 27.25rem; } }
 .hero-x svg { display: block; width: 100%; height: auto; overflow: visible; }
+/* phones: "Creative Solutions" stays on top while the cards turn below it; both leave together after the last card */
+@media (max-width: 767px) and (min-height: 500px) and (orientation: portrait) {
+  .svc-stack { --hh: calc(min(24vw, 9rem) + 2.25rem); --top: 1.25rem; --ch: 24rem; }
+  .svc-stack > .spacer-huge, .svc-stack > .dark-line, .svc-stack > .spacer-xlarge { display: none; }
+  .svc-head { position: sticky; top: var(--top); height: var(--hh); margin-bottom: calc(var(--ch) + 2.75rem); }
+  .svc-head .subtitle-wrapper { height: 1.25rem; margin-bottom: 1rem; }
+  .svc-head .heading-style-h2 { font-size: min(12vw, 4.5rem); }
+  .svc-stack .service-wrapper { margin-top: calc(-1 * var(--ch) - 1.75rem); }
+  .section-home-services .svc-stack .service-content-grid { top: calc(var(--top) + var(--hh) + 1rem + var(--i) * .25rem); min-height: var(--ch); }
+}
+@media (max-width: 359px) and (min-height: 500px) and (orientation: portrait) { .svc-stack { --ch: 27.25rem; } }
+@media (max-width: 767px) and (min-height: 500px) and (max-height: 639px) and (orientation: portrait) {
+  .svc-stack { --hh: calc(8vw + 1.75rem); --top: 1rem; }
+  .svc-head .subtitle-wrapper { margin-bottom: .5rem; }
+  .svc-head .heading-style-h2 { font-size: 7.6vw; white-space: nowrap; }
+}
