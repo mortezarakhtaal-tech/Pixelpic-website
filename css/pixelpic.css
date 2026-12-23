@@ -8631,3 +8631,7 @@ html, body { overflow-x: clip; }
   .project-content { padding-left: 2px; padding-right: .75rem; gap: .5rem; }
   .project-info-block { flex-wrap: wrap; }
 }
+/* phones: projects turn like pages, each one fully covers the one before */
+@media (max-width: 767px) and (orientation: portrait) {
+  .collection-item:has(.project-inner-grid) { position: sticky; top: 3.5rem; margin-bottom: 1.25rem; min-height: calc(100vw + 7.5rem); padding-bottom: 1rem; background-color: #ebebeb; box-shadow: 0 0 0 1px #ebebeb; }
+}
