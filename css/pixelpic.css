@@ -8555,3 +8555,10 @@ html, body { overflow-x: clip; }
 .video-consent:hover .video-cover { transform: scale(1.03); }
 .video-consent .video-hint { opacity: .9; }
 @media (max-width: 767px) { .video-consent { gap: .35rem; padding-bottom: .75rem; } .video-play { width: 2.1rem; height: 2.1rem; } .video-play:after { border-left-width: .65rem; border-top-width: .4rem; border-bottom-width: .4rem; } .video-label { font-size: 1rem; } .video-hint { font-size: .7rem; } }
+/* new logo */
+.logo-wrap { height: 2.75rem; }
+.logo, .alternate-logo { height: 2.75rem; width: auto; max-width: none; display: block; }
+.alternate-logo { opacity: 1; }
+.footer-logo { height: auto; width: 17rem; max-width: 100%; }
+.navbar:has(.w--open) .logo, .navbar:has(.w--open) .alternate-logo { content: url("/images/logo/pixelpic-header-dark.svg"); }
+@media (max-width: 767px) { .logo-wrap, .logo, .alternate-logo { height: 2.25rem; } .footer-logo { width: 14rem; } }
