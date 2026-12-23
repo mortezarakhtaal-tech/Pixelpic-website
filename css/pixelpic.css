@@ -8756,3 +8756,43 @@ html, body { overflow-x: clip; }
   .section-about-team-members .member-content-grid { padding-right: 1rem; }
   .section-about-team-members .member-postion-text, .section-about-team-members .member-description { font-size: 1.125rem; line-height: 1.45; }
 }
+/* about page: tighter rhythm between the parts (spacing only) */
+body:has(.section-about-story) { --g1: 3.5rem; --g2: 2.5rem; --g3: 1.5rem; }
+@media (max-width: 767px) { body:has(.section-about-story) { --g1: 2.25rem; --g2: 1.75rem; --g3: 1rem; } }
+.section-about-numbers .spacer-huge { padding-top: var(--g3); }
+.section-about-numbers .padding-section-large { padding-top: var(--g1); padding-bottom: 0; }
+.section-about-numbers .section-spacer { height: calc(var(--g1) + 1.5rem); }
+.section-about-numbers .spacer-large, .section-about-story ~ .call-to-action .spacer-large { padding-top: var(--g3); }
+.section-about-numbers .subtitle-wrapper, .section-about-story .subtitle-wrapper, .section-about-awards .subtitle-wrapper, .section-about-team-members .subtitle-wrapper, .section-cv-skills .subtitle-wrapper, .section-about-story ~ .call-to-action .subtitle-wrapper { margin-bottom: var(--g3); }
+.section-about-story .spacer-xlarge, .section-about-awards .spacer-xlarge, .section-cv-skills .spacer-xlarge { padding-top: var(--g2); }
+.section-about-story .spacer-huge { padding-top: var(--g2); }
+.section-about-work-process .section-spacer { height: var(--g2); }
+.section-about-work-process .padding-top.padding-xxhuge { padding-top: calc(var(--g1) + 1rem); }
+.section-about-work-process .padding-bottom.padding-xhuge { padding-bottom: var(--g1); }
+.section-about-work-process .work-process-title-item { padding-top: var(--g2); padding-bottom: var(--g2); }
+.section-about-awards .padding-section-large { padding-top: 0; padding-bottom: var(--g3); }
+.section-about-team-members .padding-section-large { padding-top: var(--g2); padding-bottom: 0; }
+.section-about-team-members .section-spacer { height: var(--g2); }
+.section-about-team-members .dividing-line { margin-top: var(--g1); }
+.section-cv-skills .padding-section-large { padding-top: var(--g1); padding-bottom: var(--g3); }
+.section-cv-skills .section-spacer { height: var(--g1); }
+.section-about-story ~ .call-to-action .padding-section-large { padding-top: var(--g1); padding-bottom: var(--g3); }
+.section-about-story ~ .call-to-action .section-spacer { height: var(--g1); }
+.section-about-awards .cv-row, .section-cv-skills .cv-row, .section-cv-skills .cv-card { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+@media (min-width: 992px) { .section-about-team-members .subtitle-wrapper { margin-bottom: .75rem; } }
+/* about page: room for the moving steps on the light side, less empty dark space */
+body:has(.section-about-story) { --step: 10.5rem; --pull: -3rem; }
+@media (max-width: 767px) { body:has(.section-about-story) { --step: 5.75rem; --pull: -1rem; } }
+.section-about-numbers .section-spacer { height: var(--step); }
+.section-about-story > .divider-component + .padding-global, .section-about-awards > .divider-component + .cv-dark { margin-top: var(--pull); }
+.section-about-story .spacer-huge { padding-top: 0; }
+.section-about-awards .padding-section-large { padding-bottom: 0; }
+.section-about-work-process .section-spacer { height: calc(var(--step) - 1.5rem); }
+.section-about-work-process .padding-top.padding-xxhuge { padding-top: 1.5rem; }
+.section-about-work-process .padding-bottom.padding-xhuge { padding-bottom: 1.5rem; }
+.section-about-team-members .padding-section-large { padding-top: 0; }
+.section-about-team-members .section-spacer { height: var(--step); }
+.section-about-story ~ .call-to-action .padding-section-large { padding-bottom: 0; }
+.section-about-story ~ .call-to-action .section-spacer { height: var(--step); }
+.section-about-story .spacer-huge { padding-top: 2.25rem; }
+@media (max-width: 767px) { .section-about-work-process .padding-top.padding-xxhuge { padding-top: 3rem; } }
