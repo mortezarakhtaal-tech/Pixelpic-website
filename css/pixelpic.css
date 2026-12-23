@@ -8801,3 +8801,15 @@ body:has(.section-about-story) { --step: 10.5rem; --pull: -3rem; }
 .section-about-header .marquee-text-component { gap: 0; }
 .section-about-header .marquee-text-container.about-page { position: relative; z-index: 0; }
 .section-about-header .about-image-wrapper { position: relative; z-index: 2; }
+/* phone about hero: photos and logo ticker larger and higher, button right below */
+@media (max-width: 767px) and (orientation: portrait) {
+  .section-about-header .header-component-grid { --a: min(72vw, calc(var(--s) - 12.5rem)); --t: calc(5.25rem + .22 * (var(--s) - 12.5rem - var(--a))); }
+  .section-about-header .about-image-wrapper, .section-about-header .marquee-text-container.about-page { position: absolute; top: calc(var(--t) + .5 * var(--a)); translate: 0 -50%; align-self: start !important; }
+  .section-about-header .about-image-wrapper { left: calc(50% - .5 * var(--a)); }
+  .section-about-header .marquee-text-container.about-page { left: 0; right: 0; }
+  .section-about-header .about-image-block { transform: none; }
+  .section-about-header .image-wrap { width: var(--a); height: var(--a); }
+  .section-about-header .image-item { width: 50%; height: 50%; }
+  .section-about-header .about-title { font-size: clamp(3.25rem, 16vw, 5.75rem); }
+  .section-about-header .header-component-grid > .padding-global { top: calc(var(--t) + var(--a) + 2.25rem); }
+}
