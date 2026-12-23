@@ -8813,3 +8813,4 @@ body:has(.section-about-story) { --step: 10.5rem; --pull: -3rem; }
   .section-about-header .about-title { font-size: clamp(3.25rem, 16vw, 5.75rem); }
   .section-about-header .header-component-grid > .padding-global { top: calc(var(--t) + var(--a) + 2.25rem); }
 }
+@media (max-width: 767px) and (orientation: portrait) { .section-about-header .header-component-grid { height: calc(var(--t) + var(--a) + 8rem); } }
