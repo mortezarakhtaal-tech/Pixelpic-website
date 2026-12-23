@@ -8814,3 +8814,35 @@ body:has(.section-about-story) { --step: 10.5rem; --pull: -3rem; }
   .section-about-header .header-component-grid > .padding-global { top: calc(var(--t) + var(--a) + 2.25rem); }
 }
 @media (max-width: 767px) and (orientation: portrait) { .section-about-header .header-component-grid { height: calc(var(--t) + var(--a) + 8rem); } }
+/* about, work experience: every job turns like a page */
+.section-about-awards .padding-section-large { --ch: 21rem; }
+@media (min-width: 992px) and (max-width: 1279px) { .section-about-awards .padding-section-large { --ch: 24rem; } }
+.cv-stack { --ct: calc(max(4rem, (100vh - var(--ch) - 2.5rem) / 2)); --i: 0; }
+.cv-stack .cv-row:nth-child(2) { --i: 1; }
+.cv-stack .cv-row:nth-child(3) { --i: 2; }
+.cv-stack .cv-row:nth-child(4) { --i: 3; }
+.cv-stack .cv-row:nth-child(5) { --i: 4; }
+.cv-stack .cv-row:nth-child(6) { --i: 5; }
+@media (min-height: 500px) and (min-width: 360px) {
+  .section-about-awards .cv-stack .cv-row { position: sticky; top: calc(var(--ct) + var(--i) * .5rem); min-height: var(--ch); align-content: center; margin-bottom: 1.5rem; padding: 2.5rem 3rem; background-color: #202020; border: 1px solid #3a3a3a; box-shadow: 0 -.4rem 1rem rgba(0, 0, 0, .18); }
+  .section-about-awards .cv-stack .cv-row:last-child { margin-bottom: 0; }
+}
+@media (min-width: 768px) and (max-width: 991px) and (min-height: 500px) { .section-about-awards .padding-section-large { --ch: 27rem; } .section-about-awards .cv-stack .cv-row { padding: 2.25rem; } }
+@media (min-width: 360px) and (max-width: 767px) and (min-height: 500px) {
+  .section-about-awards .padding-section-large { --ch: 27rem; }
+  .cv-stack { --ct: 1rem; }
+  .section-about-awards .cv-stack .cv-row { top: calc(var(--ct) + var(--i) * .25rem); align-content: start; margin-bottom: 1.25rem; padding: 1.5rem 1.15rem; gap: .5rem; }
+  .cv-stack .cv-title { font-size: 1.25rem; }
+  .cv-stack .cv-place { font-size: .9375rem; }
+  .cv-stack .cv-list { margin-top: 1rem; font-size: .9375rem; line-height: 1.5; }
+}
+@media (min-width: 360px) and (max-width: 389px) and (min-height: 500px) { .section-about-awards .padding-section-large { --ch: 32.5rem; } }
+@media (min-width: 480px) and (max-width: 767px) and (min-height: 500px) { .section-about-awards .padding-section-large { --ch: 23rem; } }
+@media (min-width: 375px) and (max-width: 767px) and (min-height: 660px) and (orientation: portrait) {
+  .section-about-awards .padding-section-large { --hh: calc(min(24vw, 9rem) + 2.25rem); }
+  .cv-head { position: sticky; top: 1.25rem; height: var(--hh); margin-bottom: calc(var(--ch) + 2.75rem); }
+  .cv-head .subtitle-wrapper { height: 1.25rem; margin-bottom: 1rem; }
+  .cv-head .heading-style-h2 { font-size: min(12vw, 4.5rem); }
+  .section-about-awards .spacer-xlarge { display: none; }
+  .section-about-awards .cv-stack { --ct: calc(var(--hh) + 2.25rem); margin-top: calc(-1 * var(--ch) - 1.75rem); }
+}
