@@ -8690,3 +8690,4 @@ html, body { overflow-x: clip; }
 @media (max-width: 479px) { .section-home-services .service-title { font-size: 6.6vw; } .section-home-services .service-image { width: 3rem; } .section-home-services .service-title-wrap { gap: .6rem; } }
 @media (max-width: 359px) { .section-home-services .service-title { font-size: 6.1vw; } .section-home-services .service-image { width: 2.75rem; } }
 @media (max-width: 359px) and (min-height: 500px) { .section-home-services .service-content-grid { min-height: 27.25rem; } }
+.hero-x svg { display: block; width: 100%; height: auto; overflow: visible; }
