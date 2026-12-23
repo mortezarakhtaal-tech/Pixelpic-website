@@ -8546,3 +8546,5 @@ h1.subtitle { font-size: inherit; line-height: inherit; font-weight: 400; text-a
 .video-label { font-size: 1.25rem; }
 .video-hint { font-size: .85rem; opacity: .7; }
 @media (max-width: 767px) { .cv-article h2 { font-size: 1.45rem; } .footer-legal { justify-content: center; } }
+.form-extra { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+html, body { overflow-x: clip; }

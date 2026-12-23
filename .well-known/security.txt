@@ -1,0 +1,4 @@
+Contact: mailto:mortezarakhtaal@gmail.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: de, en, fa
+Canonical: https://mortezarakhtala.online/.well-known/security.txt
