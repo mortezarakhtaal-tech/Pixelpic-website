@@ -8619,3 +8619,15 @@ html, body { overflow-x: clip; }
   .header-component-grid .header-inner-grid { padding-bottom: 0; }
 }
 @supports (height: 100svh) { @media (max-width: 767px) and (orientation: portrait) { .header-component-grid { --s: 100svh; } } }
+/* project lists on phones: full width, centred, close together */
+@media (max-width: 767px) {
+  .cms-list:has(.project-inner-grid) { grid-template-columns: minmax(0, 1fr); padding: 0; }
+  .w-form .cms-list:has(.project-inner-grid) { padding: 0 1.25rem; }
+  .spacer-huge:has(.project-inner-grid) { padding-top: 1.5rem; }
+  .collection-item:has(.project-inner-grid) { position: relative; top: auto; margin-bottom: 2.75rem; }
+  .collection-item:has(.project-inner-grid):last-child { margin-bottom: 0; }
+  .project-inner-grid { position: relative; top: auto; margin: 0; grid-template-columns: minmax(0, 1fr) 0 auto; gap: .9rem 0; }
+  .project-link-wrapper { width: 100%; padding: 5px; }
+  .project-content { padding-left: 2px; padding-right: .75rem; gap: .5rem; }
+  .project-info-block { flex-wrap: wrap; }
+}
