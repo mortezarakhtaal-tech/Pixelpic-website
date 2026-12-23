@@ -8744,3 +8744,15 @@ html, body { overflow-x: clip; }
   .footer .spacer-large { padding-top: 1.25rem; }
   .footer .footer-grid { margin-top: 1.25rem; }
 }
+/* about, the person behind it: heading and card fit one screen on laptop and desktop */
+@media (min-width: 992px) {
+  .section-about-team-members { --t: clamp(2.5rem, min(5vw, 8vh), 5.5rem); --ih: clamp(17rem, calc(100vh - 11rem - var(--t)), 44rem); }
+  .section-about-team-members .subtitle-wrapper { margin-bottom: .75rem; }
+  .section-about-team-members .heading-style-h2 { font-size: var(--t); }
+  .section-about-team-members .spacer-xlarge { padding-top: 1.5rem; }
+  .section-about-team-members .member-component { grid-template-columns: 1fr; max-width: calc(.75 * var(--ih) + 36rem); margin-left: auto; margin-right: auto; }
+  .section-about-team-members .member-grid { grid-template-columns: auto minmax(0, 1fr); grid-column-gap: 2.5rem; }
+  .section-about-team-members .team-member-image-wrapper { width: calc(.75 * var(--ih)); height: var(--ih); margin-bottom: 0; }
+  .section-about-team-members .member-content-grid { padding-right: 1rem; }
+  .section-about-team-members .member-postion-text, .section-about-team-members .member-description { font-size: 1.125rem; line-height: 1.45; }
+}
