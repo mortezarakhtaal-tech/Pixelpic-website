@@ -8635,3 +8635,16 @@ html, body { overflow-x: clip; }
 @media (max-width: 767px) and (orientation: portrait) {
   .collection-item:has(.project-inner-grid) { position: sticky; top: 3.5rem; margin-bottom: 1.25rem; min-height: calc(100vw + 7.5rem); padding-bottom: 1rem; background-color: #ebebeb; box-shadow: 0 0 0 1px #ebebeb; }
 }
+/* three portraits turning into each other, same top-to-bottom wipe as the page slider */
+.team-member-image-wrapper:has(.portrait-turn) { isolation: isolate; aspect-ratio: 3 / 4; height: auto; }
+.portrait-turn { position: absolute; inset: 0; animation: portrait-turn 12s infinite both; will-change: clip-path; }
+.portrait-turn:nth-child(1) { animation-delay: -1.2s; }
+.portrait-turn:nth-child(2) { animation-delay: 2.8s; }
+.portrait-turn:nth-child(3) { animation-delay: 6.8s; }
+@keyframes portrait-turn {
+  0% { z-index: 3; clip-path: inset(0 0 100% 0); animation-timing-function: cubic-bezier(.77, 0, .18, 1); }
+  9.5% { z-index: 3; clip-path: inset(0); animation-timing-function: step-end; }
+  33.333% { z-index: 2; clip-path: inset(0); animation-timing-function: step-end; }
+  66.666% { z-index: 1; clip-path: inset(0); animation-timing-function: step-end; }
+  100% { z-index: 1; clip-path: inset(0); }
+}
