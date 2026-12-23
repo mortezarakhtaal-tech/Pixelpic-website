@@ -8725,3 +8725,4 @@ html, body { overflow-x: clip; }
   .footer .back-to-top-link { width: 2.75rem; height: 2.75rem; }
 }
 @media (min-width: 560px) and (max-width: 767px) { .footer .marquee-text { font-size: 3rem; } }
+@media (max-width: 767px) { .footer .footer-block .link-wrap { height: .875rem; } }
