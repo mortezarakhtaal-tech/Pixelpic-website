@@ -8514,3 +8514,13 @@ blockquote {
 .text-rich-text p { margin: 0 0 1rem; }
 .text-rich-text ul { margin: 0 0 1.5rem; }
 .text-rich-text li { margin-bottom: .5rem; }
+
+h1.subtitle { font-size: inherit; line-height: inherit; font-weight: 400; text-align: center; }
+:where(.as-h1, .as-h2, .as-h4, .as-h6) { margin: 0; font-family: Quanta Grotesk Pro, Arial, sans-serif; font-weight: 600; text-transform: uppercase; line-height: 1; }
+:where(.as-h2, .as-h4) { line-height: 1.1; }
+.cv-lead { max-width: 46rem; margin: 0 auto; }
+.cv-link, .post-byline a, .text-rich-text a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.post-byline { opacity: .7; }
+.cv-faq { grid-template-columns: 1fr 1.5fr; }
+.cv-faq .cv-title { font-size: 1.4rem; }
+@media (max-width: 767px) { .cv-faq { grid-template-columns: 1fr; } }
