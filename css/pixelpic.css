@@ -8707,3 +8707,21 @@ html, body { overflow-x: clip; }
   .svc-head .subtitle-wrapper { margin-bottom: .5rem; }
   .svc-head .heading-style-h2 { font-size: 7.6vw; white-space: nowrap; }
 }
+/* phone footer: compact, moving dot logo on top */
+.foot-x { display: none; }
+@media (max-width: 767px) {
+  .footer { padding-bottom: 1.5rem; }
+  .footer .foot-x { display: block; width: 14rem; max-width: 100%; margin-bottom: .75rem; }
+  .foot-x svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .footer .footer-top-content { margin-bottom: 1.25rem; grid-row-gap: .5rem; }
+  .footer .footer-padding { padding-top: 0; padding-bottom: 1.5rem; }
+  .footer .footer-menu { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; justify-items: start; gap: 1.1rem 1rem; max-width: 22rem; margin: 1.75rem auto 0; }
+  .footer .spacer-large { padding-top: 1rem; }
+  .footer .marquee-text { font-size: 2.25rem; opacity: .12; }
+  .footer .marquee-text-component { gap: 0; }
+  .footer .footer-grid { margin-top: 1.25rem; gap: 1.1rem; }
+  .footer .footer-legal { justify-content: center; gap: .75rem 1.25rem; }
+  .footer .footer-text, .footer .footer-block .link-button-text, .footer .footer-legal a { font-size: .875rem; }
+  .footer .back-to-top-link { width: 2.75rem; height: 2.75rem; }
+}
+@media (min-width: 560px) and (max-width: 767px) { .footer .marquee-text { font-size: 3rem; } }
