@@ -8726,3 +8726,21 @@ html, body { overflow-x: clip; }
 }
 @media (min-width: 560px) and (max-width: 767px) { .footer .marquee-text { font-size: 3rem; } }
 @media (max-width: 767px) { .footer .footer-block .link-wrap { height: .875rem; } }
+/* desktop, laptop, tablet footer: moving dot logo on top, slim ticker */
+@media (max-width: 767px) { .footer .logo-run:nth-child(n+5) { display: none; } }
+@media (min-width: 768px) {
+  .footer .foot-x { display: block; width: 17rem; max-width: 100%; margin-bottom: 1rem; }
+  .foot-x svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .footer .marquee-text { font-size: 3.5rem; opacity: .1; }
+  .footer .marquee-text-component { gap: 0; }
+}
+@media (min-width: 768px) {
+  .footer { padding-bottom: 2rem; }
+  .footer .foot-x { width: min(17rem, 30vh); }
+  .footer .footer-logo { width: min(17rem, 30vh); }
+  .footer .footer-padding { margin-top: -2.5rem; padding-bottom: 1.5rem; }
+  .footer .footer-top-content { margin-bottom: 1.5rem; }
+  .footer .footer-menu { margin-top: 2.75rem; margin-bottom: 1rem; }
+  .footer .spacer-large { padding-top: 1.25rem; }
+  .footer .footer-grid { margin-top: 1.25rem; }
+}
